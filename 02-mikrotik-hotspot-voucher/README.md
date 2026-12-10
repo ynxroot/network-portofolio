@@ -27,7 +27,7 @@ Dokumentasi proyek portofolio jaringan komputer ini disusun untuk mensimulasikan
                  v
        [ MikroTik-CHR-1 ]
                  |
-                 |  ether2 (LAN / Hotspot)
+                 |  ether2-4 (LAN / Hotspot)
                  v
        [ gns3-webterm-1 ]
     (Client Browser & Terminal)
@@ -65,7 +65,7 @@ Dokumentasi proyek portofolio jaringan komputer ini disusun untuk mensimulasikan
 * Masuk ke **Interfaces**, beri nama port sesuai fungsinya (misal `ether1` sebagai `ISP` dan `ether2` sebagai `hotspot1`).
 * Masuk ke **Bridge**, buat dua bridge untuk memisahkan jalur WAN dan LAN:
   * `Bridge-WAN`: berisi port `ether1 (ISP)`.
-  * `Bridge-LAN`: berisi port `ether2` (jalur client Hotspot).
+  * `Bridge-LAN`: berisi port `ether2-4` (jalur client Hotspot).
 
 <p align="center">
   <img width="650" alt="Interface" src="https://github.com/user-attachments/assets/2d215636-f2b9-4afb-9404-afd559a0f877" />
