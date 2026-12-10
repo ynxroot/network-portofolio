@@ -35,7 +35,8 @@ Berikut adalah skema topologi lab virtual yang dirancang di GNS3 untuk mensimula
     (Client Browser & Terminal)
 ```
 
-&lt;!-- Paste/drag screenshot Topologi GNS3 di sini --&gt;
+&lt;!-- <img width="1920" height="1047" alt="image" src="https://github.com/user-attachments/assets/c16834d5-6a7e-42f0-bba8-c13c34322de8" />
+ --&gt;
 
 > **Catatan Lab:** Pada implementasi fisik, node `NAT1` setara dengan kabel internet dari modem ISP, `MikroTik-CHR-1` setara dengan router fisik (seperti hAP Lite), dan `gns3-webterm-1` menggantikan Access Point eksternal + perangkat pelanggan.
 
