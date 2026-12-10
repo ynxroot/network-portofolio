@@ -49,7 +49,9 @@ Berikut adalah skema topologi lab virtual yang dirancang di GNS3 untuk mensimula
 * Masuk ke **System -> Users**, buat user admin baru dengan grup `full` dan password yang aman, lalu **Disable** user default `admin`.
 * Masuk ke **System -> Identity**, ubah nama identitas router agar mudah dikenali.
 
-&lt;!-- Paste/drag screenshot System -&gt; Users &amp; Identity di Winbox di sini --&gt;
+&lt;!-- <img width="651" height="156" alt="image" src="https://github.com/user-attachments/assets/b67932b6-9e97-4f41-9e64-797d1c22da75" /> <img width="416" height="203" alt="image" src="https://github.com/user-attachments/assets/10fb9c42-5d8d-4c7a-a254-919386d4d0fd" />
+
+ --&gt;
 
 ---
 
@@ -59,7 +61,9 @@ Berikut adalah skema topologi lab virtual yang dirancang di GNS3 untuk mensimula
   * `Bridge-WAN`: berisi port `ether1 (ISP)`.
   * `Bridge-LAN`: berisi port `ether2` (jalur client Hotspot).
 
-&lt;!-- Paste/drag screenshot Interfaces &amp; Bridge di Winbox di sini --&gt;
+&lt;!-- <img width="456" height="89" alt="image" src="https://github.com/user-attachments/assets/2d215636-f2b9-4afb-9404-afd559a0f877" /> <img width="713" height="179" alt="image" src="https://github.com/user-attachments/assets/2770c08a-2355-4927-8457-76604cbf8c89" />
+
+ --&gt;
 
 ---
 
@@ -68,7 +72,10 @@ Berikut adalah skema topologi lab virtual yang dirancang di GNS3 untuk mensimula
 * Masuk ke **IP -> DNS**, isi server DNS (misal `8.8.8.8` dan `8.8.4.4`) serta centang **Allow Remote Requests**.
 * Lakukan uji koneksi dari **New Terminal** dengan perintah `ping google.com`.
 
-&lt;!-- Paste/drag screenshot DHCP Client, DNS, &amp; Ping Terminal di sini --&gt;
+&lt;!-- <img width="877" height="143" alt="image" src="https://github.com/user-attachments/assets/6e0a146e-a193-440d-a68c-928c8c9cdb4e" /> <img width="628" height="677" alt="image" src="https://github.com/user-attachments/assets/178c8855-28f6-4b17-b977-2a6340569eae" /> <img width="672" height="471" alt="image" src="https://github.com/user-attachments/assets/5be3d0e6-32af-44e1-8894-2662a41b1dc9" />
+
+
+ --&gt;
 
 ---
 
@@ -77,7 +84,10 @@ Berikut adalah skema topologi lab virtual yang dirancang di GNS3 untuk mensimula
 * Masuk ke **IP -> DHCP Server**, jalankan **DHCP Setup** pada `Bridge-LAN` untuk menentukan *IP Pool* client.
 * Masuk ke **IP -> Firewall -> NAT**, tambahkan rule `chain=srcnat`, `out-interface=Bridge-WAN`, `action=masquerade` agar client lokal dapat mengakses internet.
 
-&lt;!-- Paste/drag screenshot IP Addresses, DHCP Server, &amp; Firewall NAT di sini --&gt;
+&lt;!-- <img width="652" height="501" alt="image" src="https://github.com/user-attachments/assets/706ba1d9-58ef-4c59-a6f1-765cc9d98d8c" /> <img width="898" height="172" alt="image" src="https://github.com/user-attachments/assets/55f151b9-bf82-4922-af5c-fcbbd456e701" /> <img width="1490" height="137" alt="image" src="https://github.com/user-attachments/assets/be938356-bb00-41a0-96f3-58e2b50aa634" />
+
+
+ --&gt;
 
 ---
 
@@ -85,7 +95,9 @@ Berikut adalah skema topologi lab virtual yang dirancang di GNS3 untuk mensimula
 * Masuk ke **IP -> Hotspot**, jalankan **Hotspot Setup** pada interface `Bridge-LAN`, lalu tentukan **DNS Name** portal login serta akun admin awal.
 * Masuk ke **System -> SNTP Client**, aktifkan dan arahkan ke server NTP Indonesia agar jam router akurat untuk perhitungan masa aktif voucher.
 
-&lt;!-- Paste/drag screenshot Hotspot Setup &amp; SNTP Client di sini --&gt;
+&lt;!-- <img width="798" height="185" alt="image" src="https://github.com/user-attachments/assets/78dcc6af-729c-4986-8e82-af6c209844fa" /> <img width="535" height="353" alt="image" src="https://github.com/user-attachments/assets/96ad76e4-ecdd-4929-b110-cab2c49c377c" />
+
+ --&gt;
 
 ---
 
@@ -94,7 +106,11 @@ Berikut adalah skema topologi lab virtual yang dirancang di GNS3 untuk mensimula
 * **Di Mikhmon Server**: Tambahkan router menggunakan IP gateway MikroTik, user API, dan DNS Name Hotspot, lalu uji koneksi (**Ping** & **Connect**).
 * **Paket & Voucher**: Buat **User Profile** (paket harian/mingguan, limitasi bandwidth, mode *Remove & Record*), lalu lakukan **Generate** dan **Print** voucher.
 
-&lt;!-- Paste/drag screenshot Dashboard Mikhmon &amp; Daftar Voucher di sini --&gt;
+&lt;!-- <img width="1900" height="519" alt="image" src="https://github.com/user-attachments/assets/2accd700-4fdb-4f2e-8391-1a68bd905cf8" /> <img width="1920" height="286" alt="image" src="https://github.com/user-attachments/assets/8dff36b6-8c42-470a-9fb7-b18c1e8f8fd1" /> <img width="1917" height="301" alt="image" src="https://github.com/user-attachments/assets/2c4c2e10-eee8-435a-9352-0fda4a260b7f" /> <img width="1920" height="289" alt="image" src="https://github.com/user-attachments/assets/762437a6-e8d4-4021-a0e9-20fdbd109d62" />
+
+
+
+ --&gt;
 
 ---
 
@@ -104,4 +120,8 @@ Berikut adalah skema topologi lab virtual yang dirancang di GNS3 untuk mensimula
 2. Buka browser di webterm untuk memverifikasi *redirect* otomatis ke halaman login Hotspot.
 3. Login menggunakan kode voucher yang sudah dibuat di Mikhmon dan uji akses internet.
 
-&lt;!-- Paste/drag screenshot Halaman Login Hotspot &amp; Uji Koneksi di gns3-webterm-1 di sini --&gt;
+&lt;!-- <img width="1039" height="813" alt="image" src="https://github.com/user-attachments/assets/4e5a9a7a-5e46-45a6-88da-d4b8d3ddca02" /> <img width="1030" height="796" alt="image" src="https://github.com/user-attachments/assets/44428dc6-f502-4281-a65b-c9fb640838b3" /> <img width="1022" height="799" alt="image" src="https://github.com/user-attachments/assets/d5f7c1ae-8a27-43ea-992d-78b4c95959d7" /> <img width="1017" height="800" alt="image" src="https://github.com/user-attachments/assets/45a15634-5fd8-4bfc-804c-ca1626891458" />
+
+
+
+ --&gt;
