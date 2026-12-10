@@ -22,14 +22,7 @@ Kumpulan proyek simulasi dan implementasi jaringan komputer yang saya kerjakan m
 
 ---
 
-## 🗺️ Rencana Pengembangan
 
-- [ ] Multi-profile bandwidth dengan Simple Queue / PCQ
-- [ ] Segmentasi VLAN (admin dan hotspot)
-- [ ] Penguatan keamanan router (firewall filter dan pembatasan service)
-- [ ] Monitoring jaringan dengan The Dude / Netwatch
-
----
 
 ## 📬 Kontak
 
