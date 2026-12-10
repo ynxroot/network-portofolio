@@ -98,7 +98,7 @@ Dokumentasi proyek portofolio jaringan komputer ini disusun untuk mensimulasikan
 ---
 
 ### 4. Konfigurasi IP LAN, DHCP Server & Firewall NAT
-* Masuk ke **IP -> Addresses**, tambahkan IP gateway lokal pada `Bridge-LAN` (contoh: `10.10.10.1/24`).
+* Masuk ke **IP -> Addresses**, tambahkan IP gateway lokal pada `Bridge-LAN` (contoh: `10.10.10.100/24`).
 * Masuk ke **IP -> DHCP Server**, jalankan **DHCP Setup** pada `Bridge-LAN` untuk menentukan *IP Pool* client.
 * Masuk ke **IP -> Firewall -> NAT**, tambahkan rule `chain=srcnat`, `out-interface=Bridge-WAN`, `action=masquerade` agar client lokal dapat mengakses internet.
 
