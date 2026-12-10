@@ -1,4 +1,4 @@
-# 🌐 Network Engineering Portfolio
+# 🌐 Network Engineering Portofolio
 
 Kumpulan proyek simulasi dan implementasi jaringan komputer yang saya kerjakan menggunakan **Cisco Packet Tracer**, **GNS3**, dan **MikroTik RouterOS**. Setiap proyek dilengkapi dokumentasi langkah konfigurasi, topologi, dan hasil pengujian.
 
